@@ -2,7 +2,10 @@
 A three-dimensional space game made for people with Tourette's syndrome or disabilities to make gaming easier for them. This project uses a webcam and color tracking to move the space ship(regular WASD controls still work)
 
 ## How to run
-Visit the [live demo]()
+Visit the [live demo](https://mfbaohcmon.github.io/Starlight-Interceptor/)
+
+<img width="610" height="445" alt="image" src="https://github.com/user-attachments/assets/afcd2726-d814-4a9c-9d40-a0607fad12be" />
+
 
 ## How to play
 - Click the PLAY GAME button in the start screen
